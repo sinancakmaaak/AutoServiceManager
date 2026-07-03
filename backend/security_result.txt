@@ -1,0 +1,19 @@
+Changed database context to 'AracServisTakip'.
+Msg 443, Level 16, State 14, Server sinan\SQLEXPRESS, Procedure fn_SifreliTCNo, Line 14
+Invalid use of a side-effecting operator 'OPEN SYMMETRIC KEY' within a function.
+Msg 443, Level 16, State 14, Server sinan\SQLEXPRESS, Procedure fn_SifreliTCNo, Line 21
+Invalid use of a side-effecting operator 'CLOSE SYMMETRIC KEY' within a function.
+Msg 15151, Level 16, State 1, Server sinan\SQLEXPRESS, Line 4
+Cannot find the object 'fn_SifreliTCNo', because it does not exist or you do not have permission.
+Msg 33074, Level 16, State 1, Server sinan\SQLEXPRESS, Line 3
+Cannot create a server audit from a user database. This operation must be performed in the master database.
+Msg 33074, Level 16, State 2, Server sinan\SQLEXPRESS, Line 3
+Cannot alter a server audit from a user database. This operation must be performed in the master database.
+Msg 33073, Level 16, State 1, Server sinan\SQLEXPRESS, Line 3
+Cannot find audit 'ServisAudit' or you do not have the required permissions.
+Msg 15151, Level 16, State 1, Server sinan\SQLEXPRESS, Line 3
+Cannot find the type 'ServisYoneticisi', because it does not exist or you do not have permission.
+Msg 33106, Level 16, State 1, Server sinan\SQLEXPRESS, Line 3
+Cannot change database encryption state because no database encryption key is set.
+Msg 5069, Level 16, State 1, Server sinan\SQLEXPRESS, Line 3
+ALTER DATABASE statement failed.

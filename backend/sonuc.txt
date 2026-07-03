@@ -1,0 +1,13 @@
+Changed database context to 'AracServisTakip'.
+Changed database context to 'AracServisTakip'.
+Changed database context to 'AracServisTakip'.
+Changed database context to 'AracServisTakip'.
+Changed database context to 'AracServisTakip'.
+The module 'sp_YeniMusteriAracKaydi' depends on the missing object 'sp_TCNoSifrele'. The module will still be created; however, it cannot run successfully until the object exists.
+Changed database context to 'AracServisTakip'.
+Changed database context to 'AracServisTakip'.
+Changed database context to 'AracServisTakip'.
+Msg 443, Level 16, State 14, Server sinan\SQLEXPRESS, Procedure fn_SifreliTCNo, Line 14
+Invalid use of a side-effecting operator 'OPEN SYMMETRIC KEY' within a function.
+Msg 443, Level 16, State 14, Server sinan\SQLEXPRESS, Procedure fn_SifreliTCNo, Line 21
+Invalid use of a side-effecting operator 'CLOSE SYMMETRIC KEY' within a function.

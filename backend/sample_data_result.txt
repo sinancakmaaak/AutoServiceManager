@@ -1,0 +1,46 @@
+Changed database context to 'AracServisTakip'.
+
+(5 rows affected)
+Msg 2628, Level 16, State 1, Server sinan\SQLEXPRESS, Procedure sp_TCNoSifrele, Line 20
+String or binary data would be truncated in table 'AracServisTakip.dbo.MUSTERI', column 'TC_No'. Truncated value: ''.
+The statement has been terminated.
+Msg 2628, Level 16, State 1, Server sinan\SQLEXPRESS, Procedure sp_TCNoSifrele, Line 20
+String or binary data would be truncated in table 'AracServisTakip.dbo.MUSTERI', column 'TC_No'. Truncated value: ''.
+The statement has been terminated.
+Msg 2628, Level 16, State 1, Server sinan\SQLEXPRESS, Procedure sp_TCNoSifrele, Line 20
+String or binary data would be truncated in table 'AracServisTakip.dbo.MUSTERI', column 'TC_No'. Truncated value: ''.
+The statement has been terminated.
+Msg 2628, Level 16, State 1, Server sinan\SQLEXPRESS, Procedure sp_TCNoSifrele, Line 20
+String or binary data would be truncated in table 'AracServisTakip.dbo.MUSTERI', column 'TC_No'. Truncated value: ''.
+The statement has been terminated.
+Msg 2628, Level 16, State 1, Server sinan\SQLEXPRESS, Procedure sp_TCNoSifrele, Line 20
+String or binary data would be truncated in table 'AracServisTakip.dbo.MUSTERI', column 'TC_No'. Truncated value: ''.
+The statement has been terminated.
+
+(5 rows affected)
+
+(5 rows affected)
+
+(5 rows affected)
+
+(5 rows affected)
+
+(5 rows affected)
+
+(5 rows affected)
+
+(6 rows affected)
+
+(5 rows affected)
+
+(5 rows affected)
+
+(5 rows affected)
+
+(5 rows affected)
+
+(2 rows affected)
+
+(2 rows affected)
+
+(5 rows affected)

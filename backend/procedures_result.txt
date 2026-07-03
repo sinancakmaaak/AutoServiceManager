@@ -1,0 +1,2 @@
+Changed database context to 'AracServisTakip'.
+The module 'sp_YeniMusteriAracKaydi' depends on the missing object 'sp_TCNoSifrele'. The module will still be created; however, it cannot run successfully until the object exists.

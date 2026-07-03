@@ -1,0 +1,8 @@
+Changed database context to 'AracServisTakip'.
+'DATE' scripting variable not defined.
+'YEAR' scripting variable not defined.
+'MONTH' scripting variable not defined.
+Msg 14278, Level 16, State 1, Server sinan\SQLEXPRESS, Procedure sp_verify_schedule, Line 300
+The schedule for this job is invalid (reason: @freq_recurrence_factor must be at least 1.).
+Msg 14278, Level 16, State 1, Server sinan\SQLEXPRESS, Procedure sp_verify_schedule, Line 300
+The schedule for this job is invalid (reason: @freq_recurrence_factor must be at least 1.).
